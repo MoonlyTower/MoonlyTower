@@ -18,8 +18,7 @@ I study resource allocation and scheduling, machine learning and optimization, a
 | Project | Direction | Status |
 | :--- | :--- | :--- |
 | **PeakCut** | Data center cooling and energy storage optimization | Accepted · ACM e-Energy 2027 |
-| **Quantum networks** | Resource allocation for quantum networks | Under submission |
-| **DRIVE** | Variational quantum eigensolvers | Unpublished manuscript |
+| **Quantum networks** | Resource allocation for quantum networks | Under review |
 
 ### Background
 
